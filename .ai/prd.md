@@ -6,12 +6,6 @@
 
 Projekt koncentruje się na prostocie — brak person użytkownika, brak organizacji fiszek w talie, brak tutoriali. Docelowo MVP ma zweryfikować hipotezę, że AI potrafi generować fiszki na tyle dobrze, aby co najmniej 75% z nich było akceptowanych bez zmian.
 
-Stos technologiczny:
-- Frontend: Astro 5 + React + shadcn/ui
-- Backend: Supabase (PostgreSQL, Edge Functions, Auth)
-- AI: OpenAI API (lub inny LLM)
-- Algorytm SRS: biblioteka FSRS lub uproszczona SM-2
-
 ## 2. Problem użytkownika
 
 Ręczne tworzenie fiszek z materiałów edukacyjnych jest czasochłonne i zniechęca użytkowników do korzystania z efektywnej metody nauki jaką jest spaced repetition. Użytkownicy potrzebują narzędzia, które:
@@ -123,27 +117,6 @@ Kryteria akceptacji:
 - Po poprawnym logowaniu użytkownik jest przekierowany do głównego widoku aplikacji.
 - Przy błędnych danych wyświetlany jest komunikat „Nieprawidłowy e-mail lub hasło".
 - Sesja użytkownika jest utrzymywana do momentu wylogowania.
-
-### US-003: Reset hasła
-Tytuł: Odzyskiwanie dostępu przez reset hasła
-
-Opis: Jako użytkownik, który zapomniał hasła, chcę zresetować je za pomocą e-maila, aby odzyskać dostęp do konta.
-
-Kryteria akceptacji:
-- Na stronie logowania dostępny jest link „Zapomniałem hasła".
-- Użytkownik podaje adres e-mail i otrzymuje wiadomość z linkiem do resetu.
-- Link do resetu jest jednorazowy i ma ograniczony czas ważności.
-- Po ustawieniu nowego hasła użytkownik może zalogować się ponownie.
-
-### US-004: Logowanie przez Google
-Tytuł: Logowanie za pomocą konta Google
-
-Opis: Jako użytkownik chcę zalogować się za pomocą konta Google, aby szybciej uzyskać dostęp do aplikacji bez tworzenia osobnego hasła.
-
-Kryteria akceptacji:
-- Na stronie logowania i rejestracji dostępny jest przycisk „Zaloguj się przez Google".
-- Po autoryzacji przez Google użytkownik jest przekierowany do głównego widoku aplikacji.
-- Konto jest automatycznie tworzone przy pierwszym logowaniu przez Google.
 
 ### US-005: Generowanie fiszek z tekstu
 Tytuł: Generowanie kandydatów na fiszki przez AI
